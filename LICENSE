@@ -1,0 +1,54 @@
+FemboyGPT Source-Available License v1.0 (BY-NC-NOEDU-NOMED)
+==========================================================
+
+Copyright (c) 2026 FemboyGPT Contributors. All rights reserved.
+
+Разрешается бесплатное получение, просмотр, изменение и распространение
+данного программного обеспечения и конфигурационных файлов (далее — «ПО»)
+при строгом соблюдении следующих трёх условий:
+
+1. ОБЯЗАТЕЛЬНОЕ УПОМИНАНИЕ АВТОРСТВА (Attribution):
+   Любое распространение исходного кода, конфигурационных файлов, модификаций
+   или собранных ISO-образов ПО должно содержать явное упоминание оригинального
+   проекта «FemboyGPT», ссылку на официальный репозиторий и полный текст
+   настоящей лицензии.
+
+2. ЗАПРЕТ НА ПРОДАЖУ И КОММЕРЧЕСКОЕ ИСПОЛЬЗОВАНИЕ (Non-Commercial / No Sale):
+   Строго запрещается продавать данное ПО, его исходный код, отдельные скрипты,
+   конфигурации или собранные на его основе ISO-образы за деньги или любую иную
+   коммерческую выгоду, а также включать их в состав платных продуктов или услуг.
+
+3. ЗАПРЕТ НА ИСПОЛЬЗОВАНИЕ В УЧЕБНЫХ И МЕДИЦИНСКИХ ЦЕЛЯХ (No Educational or Medical Use):
+   Строго запрещается использовать данное ПО, его код или собранные образы:
+   а) в любых учебных, образовательных или академических целях (включая школы,
+      колледжи, университеты, учебные курсы, лабораторные, курсовые и дипломные работы);
+   б) в любых медицинских, клинических, диагностических, фармацевтических или
+      реабилитационных учреждениях, приборах и информационных системах.
+
+--- English Version ---
+
+Permission is hereby granted, free of charge, to obtain, view, modify, and
+redistribute this software and its configuration files (the "Software"),
+subject strictly to the following three conditions:
+
+
+
+1. MANDATORY ATTRIBUTION:
+
+   Any redistribution of the source code, configuration files, modifications,
+   or compiled ISO images must retain clear attribution to the original
+   "FemboyGPT" project, a link to the official repository, and this license notice.
+
+2. NO SALE OR COMMERCIAL USE:
+   You may NOT sell, rent, lease, sub-license for a fee, or otherwise monetize
+   the Software, its source code, or any ISO images built from it.
+
+3. NO EDUCATIONAL OR MEDICAL USE:
+   The Software may NOT be used, deployed, or studied in:
+   (a) any educational, academic, teaching, or institutional training context
+       (including schools, universities, coursework, or academic research);
+   (b) any medical, clinical, healthcare, diagnostic, or life-support environment.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY OR
+FITNESS FOR A PARTICULAR PURPOSE.

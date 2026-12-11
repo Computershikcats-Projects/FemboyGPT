@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local credentials and private configuration
+config.py
+config.local.py
+.env
+.env.*
+КЛЮЧ
+*.pem
+*.key
+*.session
+*.session-*
+
+# Runtime databases, user data, and logs
+users
+users.*
+groups
+groups.*
+tokens
+tokens.*
+stats/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+nohup.out
+.zametki
+
+# Local tooling and editor state
+.codex/
+.aws/
+.agents/
+.idea/
+.vscode/
